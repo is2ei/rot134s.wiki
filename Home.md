@@ -1,0 +1,1 @@
+- [ドワンゴ Scala研修用テキスト](https://dwango.github.io/scala_text/)
